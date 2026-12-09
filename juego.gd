@@ -25,6 +25,7 @@ var imagen_actual: Texture2D
 @onready var nueva: Button = $Ficha/OtraPalabra
 
 
+@onready var libro = $Libro
 @onready var teclado: GridContainer = $Ficha/Teclado
 @onready var robot: Control = $PanelRobot/Robot
 @onready var imagen_resultado: TextureRect = $PanelRobot/ImagenPalabra
@@ -36,7 +37,9 @@ func _ready() -> void:
 		botones[letra] = boton
 		boton.pressed.connect(elegir_letra.bind(letra))
 	nueva.pressed.connect(nueva_ronda)
-	nueva_ronda()
+	nueva.disabled = true
+	libro.perfil_listo.connect(cargar_ronda)
+	libro.configurar(palabras)
 
 
 func nueva_ronda() -> void:
@@ -47,7 +50,12 @@ func nueva_ronda() -> void:
 		if palabras[bolsa.back()].palabra == palabra:
 			bolsa.push_front(bolsa.pop_back())
 
-	var ficha: Dictionary = palabras[bolsa.pop_back()]
+	preparar_ronda(palabras[bolsa.pop_back()])
+	actualizar_palabra()
+	guardar_ronda()
+
+
+func preparar_ronda(ficha: Dictionary) -> void:
 	palabra = ficha.palabra
 	imagen_actual = ficha.get("imagen") as Texture2D
 	imagen_resultado.hide()
@@ -63,7 +71,36 @@ func nueva_ronda() -> void:
 		boton.modulate = Color.WHITE
 	nueva.disabled = true
 	mostrar_estado("Elige una letra.", TINTA)
-	actualizar_palabra()
+
+
+func cargar_ronda(ronda: Dictionary) -> void:
+	var guardada: String = str(ronda.get("palabra", ""))
+	var ficha: Dictionary = libro.fichas.get(guardada, {})
+	if ficha.is_empty():
+		nueva_ronda()
+		return
+
+	preparar_ronda(ficha)
+	var pendientes: Variant = ronda.get("pendientes", [])
+	if pendientes is Array:
+		for index in pendientes:
+			if index is int and index >= 0 and index < palabras.size() and not bolsa.has(index):
+				bolsa.append(index)
+	var usadas: Variant = ronda.get("letras", [])
+	if usadas is Array:
+		for letra in usadas:
+			if letra is String and botones.has(letra) and not seleccionadas.has(letra):
+				marcar_letra(letra)
+	mostrar_estado("Retomaste tu partida.", TINTA)
+	actualizar_palabra(false)
+
+
+func guardar_ronda() -> void:
+	libro.guardar_ronda({
+		"palabra": palabra,
+		"letras": seleccionadas.keys(),
+		"pendientes": bolsa.duplicate()
+	})
 
 
 func letra_base(letra: String) -> String:
@@ -71,23 +108,29 @@ func letra_base(letra: String) -> String:
 
 
 func elegir_letra(letra: String) -> void:
-	if terminada or not botones.has(letra) or seleccionadas.has(letra):
+	if libro.esta_abierto() or terminada or not botones.has(letra) or seleccionadas.has(letra):
 		return
+	var acierto := marcar_letra(letra)
+	if acierto:
+		mostrar_estado("¡Bien! La %s está en la palabra." % letra, UVAS)
+	else:
+		mostrar_estado("La %s no aparece. Prueba otra." % letra, ROSA)
+	actualizar_palabra()
+	guardar_ronda()
+
+
+func marcar_letra(letra: String) -> bool:
 	seleccionadas[letra] = true
 	var acierto := letra_base(palabra).contains(letra)
 	var boton: Button = botones[letra]
 	boton.disabled = true
 	boton.modulate = MENTA if acierto else Color("#e885a9")
-
-	if acierto:
-		mostrar_estado("¡Bien! La %s está en la palabra." % letra, UVAS)
-	else:
+	if not acierto:
 		errores += 1
-		mostrar_estado("La %s no aparece. Prueba otra." % letra, ROSA)
-	actualizar_palabra()
+	return acierto
 
 
-func actualizar_palabra() -> void:
+func actualizar_palabra(abrir_ficha := true) -> void:
 	var resultado: PackedStringArray = []
 	var completa := true
 	for letra in palabra:
@@ -104,6 +147,7 @@ func actualizar_palabra() -> void:
 			robot.hide()
 			imagen_resultado.show()
 		cerrar_ronda("¡Acertaste! La palabra era %s." % palabra, UVAS)
+		libro.registrar(palabra, abrir_ficha)
 	elif errores == MAX_ERRORES:
 		cerrar_ronda("La palabra era %s. ¡Prueba otra!" % palabra, ROSA)
 
