@@ -133,7 +133,6 @@ mouse_filter = 2
 script = ExtResource("2")
 
 [node name="ImagenPalabra" type="TextureRect" parent="PanelRobot" unique_id=1890264537]
-visible = false
 layout_mode = 0
 offset_left = 37.0
 offset_top = 47.0
@@ -378,6 +377,16 @@ offset_bottom = 117.0
 theme_override_colors/font_color = Color(0.85882, 0.80784, 0.97647, 1)
 theme_override_font_sizes/font_size = 19
 text = "Ahorcado didáctico"
+
+[node name="ProgresoNivel" type="Label" parent="." unique_id=1004273228]
+layout_mode = 0
+offset_left = 398.0
+offset_top = 92.0
+offset_right = 960.0
+offset_bottom = 123.0
+theme_override_colors/font_color = Color(0.89, 0.82, 1, 1)
+theme_override_font_sizes/font_size = 17
+horizontal_alignment = 2
 
 [node name="Libro" parent="." unique_id=172149431 instance=ExtResource("3_libro")]
 anchors_preset = 0

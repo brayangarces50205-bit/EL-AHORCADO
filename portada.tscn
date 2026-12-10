@@ -1,0 +1,170 @@
+[gd_scene format=3]
+
+[sub_resource type="StyleBoxFlat" id="Tarjeta"]
+bg_color = Color(0.19607843137254902, 0.14901960784313725, 0.29411764705882354, 1)
+corner_radius_top_left = 19
+corner_radius_top_right = 19
+corner_radius_bottom_left = 19
+corner_radius_bottom_right = 19
+
+[sub_resource type="StyleBoxFlat" id="Normal"]
+bg_color = Color(0.6509803921568628, 0.5411764705882353, 0.9098039215686274, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_left = 16
+corner_radius_bottom_right = 16
+
+[sub_resource type="StyleBoxFlat" id="Hover"]
+bg_color = Color(0.7568627450980392, 0.6666666666666666, 0.9921568627450981, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_left = 16
+corner_radius_bottom_right = 16
+
+[sub_resource type="StyleBoxFlat" id="Presionado"]
+bg_color = Color(0.5450980392156862, 0.4392156862745098, 0.8, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_left = 16
+corner_radius_bottom_right = 16
+
+[node name="Portada" type="ColorRect"]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.102, 0.079, 0.169, 1)
+
+[node name="Titulo" type="Label" parent="."]
+offset_left = 105.0
+offset_top = 68.0
+offset_right = 895.0
+offset_bottom = 150.0
+theme_override_colors/font_color = Color(1.0, 0.9764705882352941, 0.9254901960784314, 1)
+theme_override_font_sizes/font_size = 62
+text = "Palabra a Palabra"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+mouse_filter = 2
+
+[node name="Introduccion" type="Label" parent="."]
+offset_left = 180.0
+offset_top = 157.0
+offset_right = 820.0
+offset_bottom = 223.0
+theme_override_colors/font_color = Color(0.8784313725490196, 0.8313725490196079, 0.9725490196078431, 1)
+theme_override_font_sizes/font_size = 24
+text = "Adivina palabras con el robot y llena tu libro de descubrimientos."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+mouse_filter = 2
+
+[node name="Pistas" type="Panel" parent="."]
+offset_left = 48.0
+offset_top = 254.0
+offset_right = 280.0
+offset_bottom = 414.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Tarjeta")
+
+[node name="Titulo" type="Label" parent="Pistas"]
+offset_left = 12.0
+offset_top = 17.0
+offset_right = 220.0
+offset_bottom = 64.0
+theme_override_colors/font_color = Color(0.9882352941176471, 0.8901960784313725, 0.6470588235294118, 1)
+theme_override_font_sizes/font_size = 21
+text = "Sigue las pistas"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+mouse_filter = 2
+
+[node name="Detalle" type="Label" parent="Pistas"]
+offset_left = 19.0
+offset_top = 69.0
+offset_right = 213.0
+offset_bottom = 140.0
+theme_override_colors/font_color = Color(0.8784313725490196, 0.8313725490196079, 0.9725490196078431, 1)
+theme_override_font_sizes/font_size = 17
+text = "Prueba letras y descubre qué palabra se esconde."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+mouse_filter = 2
+
+[node name="Fotos" type="Panel" parent="."]
+offset_left = 720.0
+offset_top = 254.0
+offset_right = 952.0
+offset_bottom = 414.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Tarjeta")
+
+[node name="Titulo" type="Label" parent="Fotos"]
+offset_left = 12.0
+offset_top = 17.0
+offset_right = 220.0
+offset_bottom = 64.0
+theme_override_colors/font_color = Color(0.9882352941176471, 0.8901960784313725, 0.6470588235294118, 1)
+theme_override_font_sizes/font_size = 21
+text = "Abre una ficha"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+mouse_filter = 2
+
+[node name="Detalle" type="Label" parent="Fotos"]
+offset_left = 19.0
+offset_top = 69.0
+offset_right = 213.0
+offset_bottom = 140.0
+theme_override_colors/font_color = Color(0.8784313725490196, 0.8313725490196079, 0.9725490196078431, 1)
+theme_override_font_sizes/font_size = 17
+text = "Cada acierto revela una foto real y su historia."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+mouse_filter = 2
+
+[node name="Empezar" type="Button" parent="."]
+offset_left = 391.0
+offset_top = 283.0
+offset_right = 609.0
+offset_bottom = 357.0
+theme_override_font_sizes/font_size = 28
+theme_override_colors/font_color = Color(0.12549019607843137, 0.08627450980392157, 0.2235294117647059, 1)
+theme_override_colors/font_hover_color = Color(0.12549019607843137, 0.08627450980392157, 0.2235294117647059, 1)
+theme_override_colors/font_pressed_color = Color(0.12549019607843137, 0.08627450980392157, 0.2235294117647059, 1)
+theme_override_styles/normal = SubResource("Normal")
+theme_override_styles/hover = SubResource("Hover")
+theme_override_styles/pressed = SubResource("Presionado")
+text = "Empezar"
+
+[node name="Meta" type="Label" parent="."]
+offset_left = 190.0
+offset_top = 462.0
+offset_right = 810.0
+offset_bottom = 505.0
+theme_override_colors/font_color = Color(0.49411764705882355, 0.9058823529411765, 0.7529411764705882, 1)
+theme_override_font_sizes/font_size = 24
+text = "5 niveles · 50 palabras · 5 medallas"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+mouse_filter = 2
+
+[node name="Progreso" type="Label" parent="."]
+offset_left = 120.0
+offset_top = 509.0
+offset_right = 880.0
+offset_bottom = 557.0
+theme_override_colors/font_color = Color(0.8784313725490196, 0.8313725490196079, 0.9725490196078431, 1)
+theme_override_font_sizes/font_size = 18
+text = "Cada capítulo que completes te acerca a terminar tu propio libro."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+mouse_filter = 2

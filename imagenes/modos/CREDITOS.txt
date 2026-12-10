@@ -1,0 +1,882 @@
+Fotos de los modos de Palabra a Palabra
+
+Las imágenes provienen de Wikimedia Commons y se incluyen en JPEG, redimensionadas.
+Algunas fotografías muestran un ejemplo del concepto o reproducen una obra.
+Las palabras que comparten fotografía con la campaña clásica conservan sus créditos en ../fotos/CREDITOS.txt.
+
+accion-aceleracion.jpg | accion: ACELERACIÓN
+The National Guard | Public domain
+https://commons.wikimedia.org/wiki/File:Maryland_Army_National_Guard_%283290671976%29.jpg
+
+accion-acrobacia.jpg | accion: ACROBACIA
+Original uploader was AerialShowgirls at en.wikipedia | Public domain
+https://commons.wikimedia.org/wiki/File:AerialShowgirlsTissu1.jpg
+
+accion-agilidad.jpg | accion: AGILIDAD
+Gwangrung | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Julien_Do_parkour_in_park.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+accion-alerta.jpg | accion: ALERTA
+Guillaume Vachey | CC0
+https://commons.wikimedia.org/wiki/File:Security_Region%2C_EMS_and_Fire_Service_VW_Tiguan.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+accion-amortiguacion.jpg | accion: AMORTIGUACIÓN
+Avsar Aras | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Mini_Shocks.JPG
+https://creativecommons.org/licenses/by-sa/3.0
+
+accion-anticipacion.jpg | accion: ANTICIPACIÓN
+Эдгар Брещанов | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Belgium_goalkeeper_Thibaut_Courtois_making_a_save_during_the_match_against_Brazil%2C_6_July_2018.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+accion-ascenso.jpg | accion: ASCENSO
+Photograph by Mike Peel (www.mikepeel.net). | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:At_Victoria_and_Albert_Museum_2025_018.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+accion-aterrizaje.jpg | accion: ATERRIZAJE
+Pedro Aragão | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Airbus_A320-214%2C_Airbus_Industrie_JP7617615.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+accion-camuflaje.jpg | accion: CAMUFLAJE
+Charles J. Sharp | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Mossy_leaf-tailed_gecko_%28Uroplatus_sikorae%29_Montagne_d%E2%80%99Ambre_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+accion-coordinacion.jpg | accion: COORDINACIÓN, accion: SINCRONIZACIÓN
+Rafael Brais/brasil2016.gov.br | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Synchronized_swimming_at_the_2016_Summer_Olympics_-Presentation_of_the_Brazilian_team_02.jpg
+https://creativecommons.org/licenses/by/3.0
+
+accion-cronometraje.jpg | accion: CRONOMETRAJE
+https://commons.wikimedia.org/wiki/User:Lesselich | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Stoppuhr_digital_noBG.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+accion-descenso.jpg | accion: DESCENSO, accion: SLALOM
+NM i Trysil | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Tonje_Sekse_Norway_2011_Slalom.jpg
+https://creativecommons.org/licenses/by/2.0
+
+accion-desplazamiento.jpg | accion: DESPLAZAMIENTO
+JULIAN MASON from London, UK | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:London_Marathon_24.04.2016_-_DSC04997_%2826015726153%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+accion-desvio.jpg | accion: DESVÍO
+Airtuna08 at English Wikipedia | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:CR106WestboundDetour1.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+accion-empuje.jpg | accion: EMPUJE
+National Library NZ on The Commons | Public domain
+https://commons.wikimedia.org/wiki/File:Queen_Mary%27s_Auxilary_Army_Corps_tug-o-war%2C_3_August_1918_%28cropped%29.jpg
+
+accion-equilibrio.jpg | accion: EQUILIBRIO, accion: ESTABILIZACIÓN
+Steffen A. Frost | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Cambridgeslackerssaf40.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+accion-escape.jpg | accion: ESCAPE
+ORpretom | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Tulleys_Farm_Outfitter_Escape_Room.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+accion-evacuacion.jpg | accion: EVACUACIÓN
+Ed Edahl / FEMA | Public domain
+https://commons.wikimedia.org/wiki/File:Rita_evacuees_from_Houston_Texas_September_21_2005.jpg
+
+accion-freno.jpg | accion: FRENO, accion: DESACELERACIÓN
+齐健 from Peking, People's Republic of China | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Left_side_of_Flying_Pigeon.jpg
+https://creativecommons.org/licenses/by/2.0
+
+accion-giro.jpg | accion: GIRO
+Quejaytee | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Team_Les_Supreme_Free_Skate_at_the_2026_ISU_Synchronized_Skating_World_Championships_01.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+accion-impulso.jpg | accion: IMPULSO
+Andrew Hecker | Public domain
+https://commons.wikimedia.org/wiki/File:PressureSensitiveStartingBlocks.jpg
+
+accion-intercepcion.jpg | accion: INTERCEPCIÓN
+Rick Dikeman | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Football_in_Bloomington%2C_Indiana%2C_1995.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+accion-maniobra.jpg | accion: MANIOBRA
+Quirinale | Attribution
+https://commons.wikimedia.org/wiki/File:Frecce_Tricolori_2022.jpg
+
+accion-mosqueton.jpg | accion: MOSQUETÓN
+Zakabog | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Assorted_Biners.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+accion-navegacion.jpg | accion: NAVEGACIÓN
+RThiele | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Regattafeld_vor_Laboe.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+accion-paracaidas.jpg | accion: PARACAÍDAS
+Capt Raymond Geoffroy | Public domain
+https://commons.wikimedia.org/wiki/File:Bangladesh_Air_Force_%28BAF%29_paratroopers_jump_from_a_U.S._Air_Force_C-130_Hercules_aircraft_over_Bangladesh_during_exercise_Cope_South_14_Nov._10%2C_2013_131110-F-SI013-240.jpg
+
+accion-paso.jpg | accion: PASO
+IgorZed | CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Women_walking_in_Hyderabad_street.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+accion-proteccion.jpg | accion: PROTECCIÓN
+Brandenads | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:A_Wide_Variety_Of_Helmets.png
+https://creativecommons.org/licenses/by-sa/4.0
+
+accion-punteria.jpg | accion: PUNTERÍA
+derivative work: Saibo (Δ) Image-ArcheryGermanyEarly1980s-OriginalScan.jpg: RX-Guru | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:ArcheryGermanyEarly1980s-2.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+accion-rampa.jpg | accion: RAMPA
+Lionel Allorge | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Mairie_de_Boinville-le-Gaillard_4.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+accion-reflejo.jpg | accion: REFLEJO
+Pierre-Yves Beaudouin | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Mondial_Ping_-_Men%27s_Singles_-_Round_4_-_Kenta_Matsudaira-Vladimir_Samsonov_-_57.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+accion-relevo.jpg | accion: RELEVO
+derivative work: Una Smith (talk) Gold_Relay_United_Kingdom_WOC_2008.jpg: Pernak1 | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Gold_Relay_UK_WOC_2008-crop.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+accion-rescate.jpg | accion: RESCATE, accion: EXTRACCIÓN
+moms | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Crevasse_Self-Rescue.jpg
+https://creativecommons.org/licenses/by/3.0
+
+accion-salto.jpg | accion: SALTO
+Nicole Forrester | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Nicole_Forrester.JPG
+https://creativecommons.org/licenses/by-sa/3.0
+
+accion-senal.jpg | accion: SEÑAL, accion: SEÑALIZACIÓN
+Chris Downer | CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Sturminster_Marshall%2C_new_signage_on_the_A350_-_geograph.org.uk_-_1741455.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+accion-silbato.jpg | accion: SILBATO
+Zephyris at English Wikipedia | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Pea_Whistle.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+accion-suspension.jpg | accion: SUSPENSIÓN
+Glabb | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:1915_%C3%87anakkale_Bridge1.JPG
+https://creativecommons.org/licenses/by-sa/3.0
+
+accion-trayectoria.jpg | accion: TRAYECTORIA
+Clément Bucco-Lechat | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:2013_IPC_Athletics_World_Championships_-_26072013_-_Maximiliano_Rodriguez_Magi_of_Spain_during_the_Men%27s_Long_jump_-_T12.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+accion-trepa.jpg | accion: TREPA, accion: ESCALADA
+Crystal | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Crack_climbing_in_Indian_Creek%2C_Utah.jpg
+https://creativecommons.org/licenses/by/2.0
+
+aventura-acantilado.jpg | aventura: ACANTILADO
+Immanuel Giel | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:White_Cliffs_of_Dover_02.JPG
+https://creativecommons.org/licenses/by-sa/3.0
+
+aventura-alpinismo.jpg | aventura: ALPINISMO
+Troymason | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:M_Rainier.jpg
+https://creativecommons.org/licenses/by/2.0
+
+aventura-altimetro.jpg | aventura: ALTÍMETRO
+Autoría indicada en la ficha original | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Dosen-barometer.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+aventura-archipielago.jpg | aventura: ARCHIPIÉLAGO
+Autoría indicada en la ficha original | Public domain
+https://commons.wikimedia.org/wiki/File:Aegeansea.jpg
+
+aventura-arrecife.jpg | aventura: ARRECIFE
+Richard Ling <wikipedia@rling.com> | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Blue_Linckia_Starfish.JPG
+http://creativecommons.org/licenses/by-sa/3.0/
+
+aventura-avalancha.jpg | aventura: AVALANCHA
+Chagai at English Wikipedia | Public domain
+https://commons.wikimedia.org/wiki/File:Avalanche_on_Everest.jpg
+
+aventura-avistamiento.jpg | aventura: AVISTAMIENTO
+Dara Miles Wilson | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:NMAAHC_Bird_Walk.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+aventura-binoculares.jpg | aventura: BINOCULARES
+Andreas Klehr | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Binocular_with_8x_magnification_and_42_mm_lens_diameter.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+aventura-bota.jpg | aventura: BOTA
+Amanda Sandlin | CC0
+https://commons.wikimedia.org/wiki/File:Wanderlust.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+aventura-canon.jpg | aventura: CAÑÓN
+Lennart Sikkema | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_%28165872763%29.jpeg
+https://creativecommons.org/licenses/by/3.0
+
+aventura-cantimplora.jpg | aventura: CANTIMPLORA
+Ashley Pomeroy | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Military_Canteen_7984.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+aventura-cartografia.jpg | aventura: CARTOGRAFÍA
+Gerard van Schagen | Public domain
+https://commons.wikimedia.org/wiki/File:World_Map_1689.JPG
+
+aventura-cueva.jpg | aventura: CUEVA, aventura: CAVERNA
+Dave Bunnell / Under Earth Images | CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Lechuguilla_Cave_Pearlsian_Gulf.jpg
+https://creativecommons.org/licenses/by-sa/2.5
+
+aventura-cumbre.jpg | aventura: CUMBRE
+Mountaineer | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Summitting_Island_Peak.jpg
+https://creativecommons.org/licenses/by/3.0
+
+aventura-equipaje.jpg | aventura: EQUIPAJE
+TonyTheTiger | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:20180520_Away_carryon_%281%29.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+aventura-espeleologia.jpg | aventura: ESPELEOLOGÍA
+Original uploader was Dave Bunnell at en.wikipedia | CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Caving2.jpg
+https://creativecommons.org/licenses/by-sa/2.5
+
+aventura-hidratacion.jpg | aventura: HIDRATACIÓN
+Amraepowell | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Multi-use_water_bottle.JPG
+https://creativecommons.org/licenses/by-sa/3.0
+
+aventura-itinerario.jpg | aventura: ITINERARIO
+Hokachung | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Cross_Harbour_Tunnel_%281%29.JPG
+https://creativecommons.org/licenses/by/3.0
+
+aventura-lago.jpg | aventura: LAGO
+No machine-readable author provided. Marius~commonswiki assumed (based on copyright claims). | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Lake_Idro_Italy_2005-08-16.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+aventura-mochila.jpg | aventura: MOCHILA
+de:Benutzer:sjr | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Rucksack1.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+aventura-orientacion.jpg | aventura: ORIENTACIÓN, aventura: COORDENADA
+No machine-readable author provided. Mapmap~commonswiki assumed (based on copyright claims). | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Tajfuto.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+aventura-piragua.jpg | aventura: PIRAGUA
+Motorrad-67 at English Wikipedia | Attribution
+https://commons.wikimedia.org/wiki/File:Morris-canoe-600.jpg
+
+aventura-porteo.jpg | aventura: PORTEO
+Cornellier | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Portage-prospector.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+aventura-refugio.jpg | aventura: REFUGIO
+Schwiebi | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Breslauer_H%C3%BCtte_1.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+aventura-ruta.jpg | aventura: RUTA, aventura: SENDERO
+Autoría indicada en la ficha original | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Trail_between_two_fields_%28Slovenia%2C_Selo_pri_Mirni%29.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+aventura-tienda.jpg | aventura: TIENDA, aventura: CAMPAMENTO, aventura: SUPERVIVENCIA
+Trougnouf (Benoit Brummer) | CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Tent_camping_along_the_Sulayr_trail_in_La_Taha%2C_Sierra_Nevada_National_Park_%28DSCF5147%29.jpg
+https://creativecommons.org/licenses/by/4.0
+
+aventura-tormenta.jpg | aventura: TORMENTA
+Mathias Krumbholz | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Lightning_Pritzerbe_01_%28MK%29.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+aventura-travesia.jpg | aventura: TRAVESÍA, aventura: EXPLORACIÓN, aventura: EXCURSIÓN
+Paxson Woelber | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Hiking_to_the_Ice_Lakes._San_Juan_National_Forest%2C_Colorado.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+aventura-vivac.jpg | aventura: VIVAC
+Autoría indicada en la ficha original | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Israel_2_021_Sleeping_Rucksack-Tourist.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+ciencia-agua.jpg | ciencia: AGUA, aventura: RÍO, aventura: CORRIENTE
+Basile Morin | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Pirogue_running_on_the_Mekong_at_golden_hour_between_Don_Det_and_Don_Khon_Laos.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ciencia-aire.jpg | ciencia: AIRE
+Taxiarchos228 | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau_-_Flugplatz_-_Windsack.jpg
+https://creativecommons.org/licenses/by/3.0
+
+ciencia-atomo.jpg | ciencia: ÁTOMO
+Gannu03 | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Atomic_Force_Microscope_01.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ciencia-bacteria.jpg | ciencia: BACTERIA
+Madprime | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Ecoli_colonies.png
+http://creativecommons.org/licenses/by-sa/3.0/
+
+ciencia-biodiversidad.jpg | ciencia: BIODIVERSIDAD
+lubasi | CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+ciencia-calor.jpg | ciencia: CALOR, aventura: FOGATA
+Emeldil at English Wikipedia (Original text: Pavan Srinath) | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Campfire_Pinecone.png
+https://creativecommons.org/licenses/by-sa/3.0
+
+ciencia-celula.jpg | ciencia: CÉLULA
+National Institutes of Health (NIH) | Public domain
+https://commons.wikimedia.org/wiki/File:HeLa-IV.jpg
+
+ciencia-clorofila.jpg | ciencia: CLOROFILA, ciencia: FOTOSÍNTESIS
+Krzysztof P. Jasiutowicz | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Lisc_lipy.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+ciencia-conductividad.jpg | ciencia: CONDUCTIVIDAD
+RobertKuhlmann | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Lautsprecherkabel_Makro_nah.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+ciencia-corriente.jpg | ciencia: CORRIENTE
+Varistor60 | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:500kV_3-Phase_Transmission_Lines.png
+https://creativecommons.org/licenses/by-sa/4.0
+
+ciencia-densidad.jpg | ciencia: DENSIDAD
+Tweenk | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Lab_glassware.jpg
+https://creativecommons.org/licenses/by/3.0
+
+ciencia-ecosistema.jpg | ciencia: ECOSISTEMA
+Sam Beebe | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Windy_Bay_forest.jpg
+https://creativecommons.org/licenses/by/2.0
+
+ciencia-electron.jpg | ciencia: ELECTRÓN
+Raimond Spekking | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Mini_Star_416_-_cathode_ray_tube_with_deflection_coils-2212.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ciencia-erosion.jpg | ciencia: EROSIÓN
+Autoría indicada en la ficha original | CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Coastal_Erosion_Hunstanton_Cliffs.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+ciencia-espectrometro.jpg | ciencia: ESPECTRÓMETRO
+MichaelBueker | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Silver_Target_in_XPS_Spectrometer.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+ciencia-evaporacion.jpg | ciencia: EVAPORACIÓN
+Michael Gäbler | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Hallig_Hooge%2C_Germany%2C_view_from_the_Backenswarft.jpg
+https://creativecommons.org/licenses/by/3.0
+
+ciencia-fermentacion.jpg | ciencia: FERMENTACIÓN
+Agelaia | CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Sourdough_Bread_Loaf.jpg
+https://creativecommons.org/licenses/by/4.0
+
+ciencia-fosil.jpg | ciencia: FÓSIL
+PaleoNeolitic (montage creator) | CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Fossil_Diversity.png
+https://creativecommons.org/licenses/by/4.0
+
+ciencia-frecuencia.jpg | ciencia: FRECUENCIA
+No machine-readable author provided. Flapdragon assumed (based on copyright claims). | Public domain
+https://commons.wikimedia.org/wiki/File:TuningFork659Hz.jpg
+
+ciencia-gravedad.jpg | ciencia: GRAVEDAD
+SkydivePhoto | CC0
+https://commons.wikimedia.org/wiki/File:Parachute_Descent.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+ciencia-hielo.jpg | ciencia: HIELO
+W.carter | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Ice_formations_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ciencia-luz.jpg | ciencia: LUZ
+ExorcisioTe | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Crepuscular_Rays_Reno_Nevada_USA.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ciencia-magnetismo.jpg | ciencia: MAGNETISMO
+GOKLuLe 盧樂 | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Magnetite_sample_with_neodymium_magnet.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+ciencia-metamorfosis.jpg | ciencia: METAMORFOSIS
+Photo by and (c)2007 Derek Ramsey (Ram-Man) | GFDL 1.2
+https://commons.wikimedia.org/wiki/File:Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg
+http://www.gnu.org/licenses/old-licenses/fdl-1.2.html
+
+ciencia-molecula.jpg | ciencia: MOLÉCULA, ciencia: ENSAYO
+Photograph by Mike Peel (www.mikepeel.net). | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:At_Manchester_2023_2023_006.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ciencia-neurociencia.jpg | ciencia: NEUROCIENCIA
+User:KasugaHuang | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Modern_3T_MRI.JPG
+http://creativecommons.org/licenses/by-sa/3.0/
+
+ciencia-orbita.jpg | ciencia: ÓRBITA
+NASA/Bill Anders | Public domain
+https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg
+
+ciencia-oxigeno.jpg | ciencia: OXÍGENO
+Pawar0365 | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:10ltr_oxygen_cylinder.png
+https://creativecommons.org/licenses/by-sa/4.0
+
+ciencia-planeta.jpg | ciencia: PLANETA
+Kevin Gill from Los Angeles, CA, United States | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png
+https://creativecommons.org/licenses/by/2.0
+
+ciencia-prisma.jpg | ciencia: PRISMA, ciencia: REFRACCIÓN, ciencia: ESPECTRO
+Eric Rolph at English Wikipedia | CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Double-alaskan-rainbow.jpg
+https://creativecommons.org/licenses/by-sa/2.5
+
+ciencia-pulmon.jpg | ciencia: PULMÓN
+Mikael Häggström | CC0
+https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_%28PA%29_chest_radiograph_%28X-ray%29.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+ciencia-roca.jpg | ciencia: ROCA
+The stone gate | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Bianco_Sardo_Granit_mit_polierter_Oberfl%C3%A4che.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ciencia-sangre.jpg | ciencia: SANGRE
+Wesalius | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Venous_and_arterial_blood.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+ciencia-semilla.jpg | ciencia: SEMILLA
+Alexander Klepnev | CC BY 4.0
+https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%B5_%D1%81%D0%B5%D0%BC%D1%8F%D0%BD.jpg
+https://creativecommons.org/licenses/by/4.0
+
+ciencia-termometro.jpg | ciencia: TERMÓMETRO
+Anonimski | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Mercury_Thermometer.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+ciencia-termosfera.jpg | ciencia: TERMÓSFERA
+United States Air Force photo by Senior Airman Joshua Strang | Public domain
+https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg
+
+ciencia-vacuna.jpg | ciencia: VACUNA
+SELF Magazine | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Young_girl_about_to_receive_a_vaccine_in_her_upper_arm_%2848545990252%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+cultura-arqueologia.jpg | cultura: ARQUEOLOGÍA
+Tadeusz Biniewski | CC BY-SA 3.0 pl
+https://commons.wikimedia.org/wiki/File:Excavations_at_Faras_049.jpg
+https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+
+cultura-arte.jpg | cultura: ARTE
+User:Gloumouth1 | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Le_Louvre_-_Aile_Richelieu.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+cultura-artesania.jpg | cultura: ARTESANÍA
+Stephen Kennedy | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Women_Making_Batik%2C_Ketelan_crop.jpg
+https://creativecommons.org/licenses/by/2.0
+
+cultura-baile.jpg | cultura: BAILE, cultura: COREOGRAFÍA
+Barry Goyette from San Luis Obispo, USA | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Two_dancers.jpg
+https://creativecommons.org/licenses/by/2.0
+
+cultura-biblioteca.jpg | cultura: BIBLIOTECA
+Joe Crawford from Moorpark, California, USA | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:SanDiegoCityCollegeLearningResource_-_bookshelf.jpg
+https://creativecommons.org/licenses/by/2.0
+
+cultura-bordado.jpg | cultura: BORDADO
+Autoría indicada en la ficha original | Public domain
+https://commons.wikimedia.org/wiki/File:Kantha_%28Quilt%29_LACMA_AC1994.131.1.jpg
+
+cultura-caligrafia.jpg | cultura: CALIGRAFÍA
+Unknown authorUnknown author | Public domain
+https://commons.wikimedia.org/wiki/File:Letter_by_Ouyang_Xiu.jpg
+
+cultura-caligrama.jpg | cultura: CALIGRAMA
+UnknownUnknown | Public domain
+https://commons.wikimedia.org/wiki/File:Guillaume_Apollinaire_foto.jpg
+
+cultura-canto.jpg | cultura: CANTO, cultura: CORO
+Atleett | CC0
+https://commons.wikimedia.org/wiki/File:Engelbrektskyrkan_h%C3%B6gm%C3%A4ssa_Alla_sj%C3%A4lars_dag_2026_k%C3%B6rframtr%C3%A4dande.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+cultura-carnaval.jpg | cultura: CARNAVAL
+Alex22Ortega | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Carnaval_de_barranquilla.png
+https://creativecommons.org/licenses/by-sa/4.0
+
+cultura-ceramica.jpg | cultura: CERÁMICA
+Chukwukajustice | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Traditional_pottery_in_Nigeria_%28Ikpu_ite%29_19.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+cultura-circo.jpg | cultura: CIRCO
+The Strobridge Litho. Co., Cincinnati & New York. | Public domain
+https://commons.wikimedia.org/wiki/File:Barnum_%26_Bailey_clowns_and_geese2.jpg
+
+cultura-comparsa.jpg | cultura: COMPARSA
+Gladys Almeida | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Chica_en_Comparsa%2C_Carnavales_de_Maturin.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+cultura-concierto.jpg | cultura: CONCIERTO, cultura: REPERTORIO
+SteveHopson at English Wikipedia | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:ACL2009SBH.jpg
+https://creativecommons.org/licenses/by/3.0
+
+cultura-cuento.jpg | cultura: CUENTO, juegos: NARRATIVA
+Sladen, Douglas Brooke Wheelton, 1856-1947 | CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:A_Story-teller_reciting_from_the_%22Arabian_Nights.%22_%281911%29_-_TIMEA.jpg
+https://creativecommons.org/licenses/by-sa/2.5
+
+cultura-cumbia.jpg | cultura: CUMBIA
+Luis Pérez | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Bailando_Cumbia.jpg
+https://creativecommons.org/licenses/by/2.0
+
+cultura-docudrama.jpg | cultura: DOCUDRAMA
+Myrabella | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Bataille_Waterloo_1815_reconstitution_2011_3.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+cultura-escultura.jpg | cultura: ESCULTURA
+antmoose | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Dying_gaul.jpg
+https://creativecommons.org/licenses/by/2.0
+
+cultura-feria.jpg | cultura: FERIA
+JATAWTF | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:2008Overview1.JPG
+http://creativecommons.org/licenses/by-sa/3.0/
+
+cultura-festival.jpg | cultura: FESTIVAL
+Hunter Kahn | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Weezer_Bethlehem_2019_5.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+cultura-flauta.jpg | cultura: FLAUTA
+Photos by Yasuhiko Sano, Nov 2005, Buffet Crampon and Yamaha; Editing + Collage Gisbert König | Public domain
+https://commons.wikimedia.org/wiki/File:Shinobue_and_other_flutes-3.jpg
+
+cultura-foto.jpg | cultura: FOTO
+Noah Wulf | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Photographer_Photographing_Nevada_Mountains.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+cultura-guitarra.jpg | cultura: GUITARRA
+User:Martin Möller | CC BY-SA 2.0 de
+https://commons.wikimedia.org/wiki/File:Classical_Guitar_two_views2.png
+https://creativecommons.org/licenses/by-sa/2.0/de/deed.en
+
+cultura-historieta.jpg | cultura: HISTORIETA
+Print made by: Richard Newton Published by: William Holland | Public domain
+https://commons.wikimedia.org/wiki/File:Progress_of_a_Scotsman_%28BM_1868%2C0612.1247_1%29.jpg
+
+cultura-iconografia.jpg | cultura: ICONOGRAFÍA
+Pvasiliadis | Public domain
+https://commons.wikimedia.org/wiki/File:The_Ladder_of_Divine_Ascent_Monastery_of_St_Catherine_Sinai_12th_century.jpg
+
+cultura-leyenda.jpg | cultura: LEYENDA
+John Collier | Public domain
+https://commons.wikimedia.org/wiki/File:John_Collier_-_Lady_Godiva_-_c_1898_-_Herbert_Art_Gallery_and_Museum.jpg
+
+cultura-libro.jpg | cultura: LIBRO, cultura: NOVELA
+NYC Wanderer (Kevin Eng) | CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+cultura-litografia.jpg | cultura: LITOGRAFÍA
+Charles Marion Russell | Public domain
+https://commons.wikimedia.org/wiki/File:Charles_Marion_Russell_-_The_Custer_Fight_%281903%29.jpg
+
+cultura-mascara.jpg | cultura: MÁSCARA
+Photo: Andreas Praefcke | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Ravensburg_Fasnet_Papierkrattler_2005.jpg
+https://creativecommons.org/licenses/by/3.0
+
+cultura-mitologia.jpg | cultura: MITOLOGÍA
+Exekias as potter (signed) - not to be confused with the famous one (GR 1836.2-24.127 - Vase B 210 Loc. Main floor, Room 13: Greece 1050-520 BC) painted by Exekias | Public domain
+https://commons.wikimedia.org/wiki/File:Achilles_Penthesileia_BM_B209.jpg
+
+cultura-monumento.jpg | cultura: MONUMENTO
+Halley Pacheco de Oliveira | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Monumento_ao_Cristo_Redentor.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+cultura-mural.jpg | cultura: MURAL
+Didier Descouens | Public domain
+https://commons.wikimedia.org/wiki/File:Capitole_Toulouse_-_Salle_des_Illustres_-_Toulouse_coop%C3%A9rant_%C3%A0_la_d%C3%A9fense_nationale_1897_-_Jean-Andr%C3%A9_Rixens.jpg
+
+cultura-museo.jpg | cultura: MUSEO
+Melizabethi123 | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Smithsonian-Museum_of_Natural_History_%28cropped%29.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+cultura-orquesta.jpg | cultura: ORQUESTA
+Սէրուժ Ուրիշեան (Serouj Ourishian) | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:National_Chamber_Orchestra_of_Armenia.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+cultura-pantomima.jpg | cultura: PANTOMIMA
+Ronald | CC BY-SA 1.0
+https://commons.wikimedia.org/wiki/File:Jean_%2B_Brigitte_Soubeyran_Im_Zirkus.JPG
+https://creativecommons.org/licenses/by-sa/1.0
+
+cultura-patrimonio.jpg | cultura: PATRIMONIO
+Draceane | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_%28012%29.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+cultura-ritmo.jpg | cultura: RITMO, cultura: TAMBOR
+NPS | Public domain
+https://commons.wikimedia.org/wiki/File:DrumMozartRegiment.jpg
+
+cultura-taller.jpg | cultura: TALLER
+Tom Murphy VII | Public domain
+https://commons.wikimedia.org/wiki/File:EWM_shop_2007.jpg
+
+cultura-teatro.jpg | cultura: TEATRO
+Lafayette Photo, London | Public domain
+https://commons.wikimedia.org/wiki/File:Bernhardt_Hamlet2.jpg
+
+cultura-tradicion.jpg | cultura: TRADICIÓN, cultura: MESTIZAJE
+Andrés Marín Jarque | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Dansa_tradicional_valenciana_-_Museu_Valenci%C3%A0_d%27Etnologia.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+cultura-traje.jpg | cultura: TRAJE
+FroyR | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:WLF_frobas_%283%29.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+cultura-verso.jpg | cultura: VERSO, cultura: RIMA, cultura: POEMA
+Kritzolina | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Kyle_Dacuyan_at_the_Poesiefestival_Berlin_2019_03.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+juegos-acertijo.jpg | juegos: ACERTIJO, juegos: CRUCIGRAMA
+Lpele | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Set_of_various_puzzles.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+juegos-ajedrez.jpg | juegos: AJEDREZ, juegos: JAQUE, juegos: MATE, juegos: ESTRATEGIA
+Alan Light | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:ChessSet.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+juegos-arcade.jpg | juegos: ARCADE, juegos: REJUGABILIDAD
+Risinng-dragon at Japanese Wikipedia | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Daiichhisega.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+juegos-avatar.jpg | juegos: AVATAR
+Tehsigo Eternamente (J Mondragon) from USA | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:LBCC_2014_-_Loki_and_Friends_%2815239112498%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+juegos-baraja.jpg | juegos: BARAJA
+WhiteDr4ag0n | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Playing_cards_collage.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+juegos-canica.jpg | juegos: CANICA
+Wendy | CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Marble_collector_-_Flickr_-_smkybear.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+juegos-carta.jpg | juegos: CARTA
+Ron Maijen | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:AcetoFive.JPG
+https://creativecommons.org/licenses/by-sa/3.0
+
+juegos-clasificacion.jpg | juegos: CLASIFICACIÓN
+Ulysses Arts | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:James_-_Nelum_Pokuna_concert_photo.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+juegos-cooperacion.jpg | juegos: COOPERACIÓN
+U.S. Navy photo by Photographer's Mate 2nd Class Damon J. Moritz. | Public domain
+https://commons.wikimedia.org/wiki/File:US_Navy_040518-N-9693M-015_A_squad_of_Midshipmen_work_with_a_log_as_part_of_teamwork_training_during_Sea_Trials.jpg
+
+juegos-dado.jpg | juegos: DADO
+Diacritica | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:6sided_dice_%28cropped%29.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+juegos-desafio.jpg | juegos: DESAFÍO, juegos: PLATAFORMA, juegos: PROGRESIÓN, accion: OBSTÁCULO
+User:Rahzel | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Obstacle_race_1.jpg
+https://creativecommons.org/licenses/by/3.0
+
+juegos-desempate.jpg | juegos: DESEMPATE
+Markus Unger from Vienna, Austria | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Penalty_kick_Lahm_Cech_Champions_League_Final_2012.jpg
+https://creativecommons.org/licenses/by/2.0
+
+juegos-domino.jpg | juegos: DOMINÓ
+No machine-readable author provided. Peng assumed (based on copyright claims). | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Dominospiel.JPG
+http://creativecommons.org/licenses/by-sa/3.0/
+
+juegos-equipo.jpg | juegos: EQUIPO
+Biso | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Bulgarian_national_football_team.JPG
+https://creativecommons.org/licenses/by/3.0
+
+juegos-escondite.jpg | juegos: ESCONDITE, juegos: LABERINTO
+marsroverdriver | CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Traquair_House_Maze.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+juegos-medalla.jpg | juegos: MEDALLA
+Pisanello | CC0
+https://commons.wikimedia.org/wiki/File:Portrait_medal_of_Cecilia_Gonzaga_%28obverse%29%3B_Innocence_and_a_Unicorn_in_a_Moonlit_Landscape_%28reverse%29_MET_DP-1241-015_%28cropped%29.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+juegos-meta.jpg | juegos: META
+Eija | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Track_and_field_stadium.jpg
+https://creativecommons.org/licenses/by/2.0
+
+juegos-minijuego.jpg | juegos: MINIJUEGO
+Asanagi | CC0
+https://commons.wikimedia.org/wiki/File:Daikeien_amusement_arcade_2018-05-10.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+juegos-multijugador.jpg | juegos: MULTIJUGADOR
+Bruce Liu | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:LGD_Gaming_at_the_2015_LPL_Summer_Finals.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+juegos-pareja.jpg | juegos: PAREJA
+Matthew (WMF) | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:WMCZ_Protected_Areas_Card_Game-7_%28cropped%29.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+juegos-peon.jpg | juegos: PEÓN
+MichaelMaggs | CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Chess_piece_-_White_pawn.JPG
+https://creativecommons.org/licenses/by-sa/2.5
+
+juegos-premio.jpg | juegos: PREMIO
+Homo Anchorus | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Benin%2C_Championnats_nationaux_de_scrabble_2019%2C_troph%C3%A9es.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+juegos-punto.jpg | juegos: PUNTO, juegos: EMPATE, juegos: MARCADOR
+Schmackity at English Wikipedia | Public domain
+https://commons.wikimedia.org/wiki/File:New_scoreboard.jpg
+
+juegos-rayuela.jpg | juegos: RAYUELA
+Dave Parker | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Hopscotch_in_California.jpg
+https://creativecommons.org/licenses/by/2.0
+
+juegos-record.jpg | juegos: RÉCORD, accion: CARRERA, accion: VELOCIDAD, accion: ESPRINT
+Nick Webb from London, United Kingdom | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Usain_Bolt_2012_Olympics_1.jpg
+https://creativecommons.org/licenses/by/2.0
+
+juegos-reina.jpg | juegos: REINA
+MichaelMaggs | CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Chess_piece_-_White_queen.jpg
+https://creativecommons.org/licenses/by-sa/2.5
+
+juegos-rompecabezas.jpg | juegos: ROMPECABEZAS
+Scouten | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Jigsaw_puzzle_01_by_Scouten.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+juegos-simulacion.jpg | juegos: SIMULACIÓN
+U.S. Navy photo by Photographer's Mates Airman Chris Howell. | Public domain
+https://commons.wikimedia.org/wiki/File:980310-N-7355H-003_Simulator_Training.jpg
+
+juegos-sudoku.jpg | juegos: SUDOKU
+Спасимир | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:World_Sudoku_Championship_2015_Sofia_Bulgaria_01.JPG
+https://creativecommons.org/licenses/by-sa/3.0
+
+juegos-tablero.jpg | juegos: TABLERO
+Horst Frank | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:German_Monopoly_board_in_the_middle_of_a_game.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+juegos-tangram.jpg | juegos: TANGRAM
+Nevit Dilmen | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Tangram_set_00.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+juegos-torneo.jpg | juegos: TORNEO
+Andrej Jakobčič | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Sahovska_olimpiada_Bled_2002_1.JPG
+http://creativecommons.org/licenses/by-sa/3.0/
+
+juegos-trompo.jpg | juegos: TROMPO
+Davidturnswood | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:A_tough_gang_of_Spinning_Tops_%28cropped%29.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+juegos-turno.jpg | juegos: TURNO, juegos: FICHA, juegos: REGLA, juegos: MECÁNICA, juegos: INVENTARIO
+U.S. Navy photo by Chief Mass Communication Specialist Steve Carlson | Public domain
+https://commons.wikimedia.org/wiki/File:US_Navy_110713-N-NT881-124_Personnel_Specialist_2nd_Class_James_Vail%2C_left%2C_and_Boatswain%27s_Mate_2nd_Class_Nathaniel_Eaton_play_board_games_with_ch.jpg
+
+juegos-zancos.jpg | juegos: ZANCOS
+WAVRIK | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Ethiopia_Banna_tribe_kids.jpg
+https://creativecommons.org/licenses/by-sa/4.0
