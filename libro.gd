@@ -39,6 +39,7 @@ var reto_resuelto := false
 @onready var abrir: Button = $Abrir
 @onready var cortina: ColorRect = $Cortina
 @onready var portada: ColorRect = $Cortina/Portada
+@onready var color_cortina: Color = cortina.color
 @onready var empezar: Button = $Cortina/Portada/Empezar
 @onready var acceso: Panel = $Cortina/Acceso
 @onready var entrada_usuario: LineEdit = $Cortina/Acceso/Usuario
@@ -116,6 +117,7 @@ func configurar(palabras: Array[Dictionary]) -> void:
 		fichas[ficha.get("id", ficha.palabra)] = ficha
 	actualizar_boton()
 	abrir.disabled = true
+	cortina.color = portada.color
 	cortina.show()
 	acceso.hide()
 	inicio.hide()
@@ -125,6 +127,7 @@ func configurar(palabras: Array[Dictionary]) -> void:
 
 
 func mostrar_acceso() -> void:
+	cortina.color = color_cortina
 	portada.hide()
 	acceso.show()
 	continuar.disabled = entrada_usuario.text.strip_edges().is_empty()
