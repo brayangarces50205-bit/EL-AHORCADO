@@ -15,9 +15,9 @@ dest_files=["res://.godot/imported/tortuga.jpg-6ec0131a59a16cf771c8d506f62d0880.
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.7
+compress/lossy_quality=0.82
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

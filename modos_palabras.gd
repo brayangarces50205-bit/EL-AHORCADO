@@ -309,9 +309,9 @@ static func crear(clasicas: Array[Dictionary]) -> Dictionary:
 			var campos := linea.split("|", false, 1)
 			var titulo := campos[0]
 			var original: Dictionary = ilustradas.get(titulo, {})
-			var imagen := original.get("imagen") as Texture2D
+			var imagen: Variant = original.get("imagen")
 			if imagen == null:
-				imagen = FotosModos.cargar(modo, titulo)
+				imagen = FotosModos.ruta(modo, titulo)
 			palabras.append({
 				"id": "%s:%s" % [modo, titulo],
 				"modo": modo,

@@ -2,6 +2,7 @@ extends Control
 
 # Cada ficha del banco tiene palabra, categoría, pista e imagen.
 const BancoPalabras = preload("res://palabras.gd")
+const Fotos = preload("res://fotos_modos.gd")
 const Modos = preload("res://modos_palabras.gd")
 @export var palabras: Array[Dictionary] = BancoPalabras.PALABRAS
 
@@ -23,7 +24,6 @@ var botones: Dictionary = {}
 var palabra := ""
 var errores := 0
 var terminada := false
-var imagen_actual: Texture2D
 @onready var categoria: Label = $Ficha/Categoria
 @onready var pista: Label = $Ficha/Pista
 @onready var letras: Label = $Ficha/Palabra
@@ -128,7 +128,6 @@ func nueva_ronda() -> void:
 func preparar_ronda(ficha: Dictionary) -> void:
 	palabra = ficha.palabra
 	id_actual = ficha.get("id", palabra)
-	imagen_actual = ficha.get("imagen") as Texture2D
 	imagen_resultado.hide()
 	imagen_resultado.texture = null
 	robot.show()
@@ -242,6 +241,7 @@ func actualizar_palabra(abrir_ficha := true) -> void:
 	intentos.text = "%d de %d intentos restantes" % [MAX_ERRORES - errores, MAX_ERRORES]
 	robot.actualizar(errores)
 	if completa:
+		var imagen_actual := Fotos.textura(libro.fichas[id_actual]) if id_actual != "" else null
 		if imagen_actual:
 			imagen_resultado.texture = imagen_actual
 			robot.hide()

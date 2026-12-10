@@ -1,5 +1,6 @@
 extends Control
 
+const Fotos = preload("res://fotos_modos.gd")
 const Modos = preload("res://modos_palabras.gd")
 const Retos = preload("res://retos_libro.gd")
 
@@ -285,6 +286,8 @@ func actualizar_indice(id: String = "") -> void:
 	vacio.visible = not hay_fichas
 	vacio.text = "Todavía no hay fichas en esta sección. Acierta una palabra de este modo para añadir la primera."
 	palabra.visible = hay_fichas
+	if not hay_fichas:
+		foto.texture = null
 	foto.visible = hay_fichas
 	$Cortina/Album/MarcoFoto.visible = hay_fichas
 	lectura.visible = hay_fichas
@@ -312,7 +315,7 @@ func mostrar_ficha(posicion: int) -> void:
 	numero.text = "Ficha %d de %d" % [posicion + 1, ids_visibles.size()]
 	var ficha: Dictionary = fichas[ids_visibles[posicion]]
 	palabra.text = ficha.palabra.capitalize()
-	foto.texture = ficha.get("imagen") as Texture2D
+	foto.texture = Fotos.textura(ficha)
 	var historia: String = ficha.get("historia", "")
 	detalle.text = "Descripción\n%s" % ficha.get("descripcion", ficha.pista)
 	if not historia.is_empty():
@@ -453,7 +456,7 @@ func iniciar_reto(vista: String) -> void:
 		actividades.grab_focus()
 		return
 	if vista == "foto":
-		foto.texture = fichas[id_reto].get("imagen") as Texture2D
+		foto.texture = Fotos.textura(fichas[id_reto])
 		foto.show()
 		$Cortina/Album/MarcoFoto.show()
 	respuesta.editable = true

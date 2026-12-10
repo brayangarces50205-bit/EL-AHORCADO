@@ -245,6 +245,13 @@ const ARCHIVOS := {
 }
 
 
-static func cargar(modo: String, palabra: String) -> Texture2D:
+static func ruta(modo: String, palabra: String) -> String:
 	var archivo: String = ARCHIVOS[modo][palabra]
-	return load(CARPETA + archivo) as Texture2D
+	return CARPETA + archivo
+
+
+static func textura(ficha: Dictionary) -> Texture2D:
+	var archivo: Variant = ficha.get("imagen")
+	if archivo is String and not archivo.is_empty():
+		return load(archivo) as Texture2D
+	return archivo as Texture2D
